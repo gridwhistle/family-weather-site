@@ -78,3 +78,5 @@ blockquote { margin: 16px 0; padding: 12px 18px; border-left: 3px solid var(--su
 .article-shot figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.35; }
 .readmore { list-style: none; padding: 0; }
 .readmore li { margin: 10px 0; }
+.shots figure.wide { width: 320px; }
+@media (min-width: 700px) { .shots figure.wide { width: 300px; } }
