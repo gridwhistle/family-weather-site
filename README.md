@@ -7,6 +7,7 @@ The public pages for Family Weather: Side by Side, served by GitHub Pages from t
 - `/support/` support page (App Store Connect support URL)
 - `/duo/` page for iPhone Duo owners (links to the Duo custom product page, ct=site-duo)
 - `/compare-weather-two-cities/`, `/weather-where-your-parents-live/`, `/long-distance-family-ideas/` articles
+- `/get/` landing page for the Meta video ads (noindex, not in the sitemap). Ads link to `/get/?v=b` or `/get/?v=c`; the hook text and the App Store campaign token (`ct=meta-b` / `meta-c`) follow `v`
 - `sitemap.xml` lists every page; add new pages to it
 - `og-image.png` (1200x630) is the link preview image; `images/` holds screenshots cut from the 1.1 app preview
 

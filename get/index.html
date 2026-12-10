@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Weather: everyone you love, one screen</title>
+<meta name="description" content="See Mom's weather next to yours, with a warm, funny line that gives you a reason to call. Search Family Weather on the App Store.">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6826905686">
+<meta name="theme-color" content="#141a35">
+<link rel="icon" href="../icon-180.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Family Weather">
+<meta property="og:title" content="When did you last call Mom?">
+<meta property="og:description" content="Everyone you love, one screen. Family Weather for iPhone.">
+<meta property="og:image" content="https://gridwhistle.github.io/family-weather-site/og-image.png">
+<style>
+  /* Landing page for the Meta video ads (B and C). Not in the sitemap, not indexed. */
+  .get h1 { font-size: 42px; }
+  .get .lede { font-size: 20px; margin: 8px auto 20px; max-width: 30em; }
+  .get .button { font-size: 19px; padding: 16px 30px; margin: 8px 0; }
+  .get .quote { text-align: center; font-style: italic; color: var(--text); font-size: 18px; margin: 18px auto 0; max-width: 28em; }
+  .get .note { font-size: 15px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main class="get">
+  <section class="hero">
+    <img src="../icon-180.png" alt="Family Weather app icon">
+    <p class="eyebrow">Family Weather</p>
+    <h1 id="hook">When did you last call Mom?</h1>
+    <p class="lede">Everyone you love on one screen, each with their own sky. A warm, funny line under each person gives you a little reason to reach out.</p>
+    <a class="button" href="https://apps.apple.com/app/apple-store/id6826905686?pt=128634784&amp;ct=meta&amp;mt=8" data-ct="meta">Get it on the App Store</a>
+    <p class="note">For iPhone, iPad and Apple&nbsp;Watch. No account needed.</p>
+  </section>
+
+  <section class="shots" aria-label="Family Weather screens">
+    <figure>
+      <img src="../images/meta/family.webp" width="220" height="433" alt="The Family screen: Mom in Miami at 83 degrees, Grandpa in Oslo at 31 and snowing, Sam in Tokyo and Aunt Rosa in Lisbon, each with a short line like Snow at Grandpa's. Ask for a picture before it melts.">
+      <figcaption>Everyone you love, one screen</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/meta/compare.webp" width="220" height="433" loading="lazy" alt="Compare: 58 degrees and cloudy in Chicago next to 84 and clear in Miami, 26 degrees warmer, with the line Mom's day looks nicer">
+      <figcaption>Your sky vs. Mom's</figcaption>
+    </figure>
+    <figure>
+      <img src="../images/meta/sky-from-mom.webp" width="220" height="433" loading="lazy" alt="An envelope with the words A sky from Mom: their sky in Miami, 10 minutes ago, and an Open button">
+      <figcaption>Send your sky. Get hers back.</figcaption>
+    </figure>
+  </section>
+
+  <p class="quote">“Snow at Grandpa’s. Ask for a picture before it melts.”</p>
+
+  <section class="hero">
+    <a class="button" href="https://apps.apple.com/app/apple-store/id6826905686?pt=128634784&amp;ct=meta&amp;mt=8" data-ct="meta">Get Family Weather</a>
+    <p class="note">Everything stays on your phone. No live location sharing.</p>
+  </section>
+
+  <footer class="center">
+    <p><a href="../">Family Weather home</a> · <a href="../support/">Support</a> · <a href="../privacy/">Privacy policy</a></p>
+  </footer>
+</main>
+<script>
+// Each ad links here with ?v=b or ?v=c. The hook matches the video, and the
+// App Store links carry ct=meta-b / meta-c so App Store Connect counts each ad.
+(function () {
+  var v = (new URLSearchParams(location.search).get('v') || '').toLowerCase();
+  var hooks = { b: 'When did you last call Mom?', c: 'Your weather app forgot Mom.' };
+  if (!hooks[v]) return;
+  document.getElementById('hook').textContent = hooks[v];
+  document.querySelectorAll('a[data-ct="meta"]').forEach(function (a) {
+    a.href = a.href.replace('ct=meta&', 'ct=meta-' + v + '&');
+    a.dataset.ct = 'meta-' + v;
+  });
+})();
+</script>
+</body>
+</html>
