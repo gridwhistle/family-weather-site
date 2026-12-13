@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Family Weather: Your Family's Weather, Side by Side</title>
-<meta name="description" content="See the weather where your family lives, next to yours, with the time there. Compare two cities and text them in one tap. For iPhone, iPad and Apple Watch.">
+<meta name="description" content="See the weather where your family lives, next to yours, with the time there. A warm, funny line gives you a reason to call, and a text writes itself. Free for iPhone, iPad and Apple Watch.">
 <link rel="canonical" href="https://gridwhistle.github.io/family-weather-site/">
 <meta name="apple-itunes-app" content="app-id=6826905686">
 <meta name="theme-color" content="#141a35">
@@ -27,7 +27,7 @@
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Family Weather: Side by Side",
+  "name": "Family Weather: Mom's Sky Too",
   "alternateName": "Family Weather",
   "description": "See the weather where your family lives next to yours, with the time there, compare two cities and send a ready-made text in one tap.",
   "url": "https://gridwhistle.github.io/family-weather-site/",
@@ -42,68 +42,239 @@
   "publisher": { "@type": "Organization", "name": "Gridwhistle" }
 }
 </script>
+<script src="home.js" defer></script>
 </head>
-<body>
+<body class="home">
 <main>
-  <section class="hero">
-    <img src="icon-224.png" width="112" height="112" alt="Family Weather app icon">
-    <p class="eyebrow">Family Weather: Side by Side</p>
-    <h1>Your family's weather, side by side</h1>
-    <p class="lede">Stay in touch, rain or shine. See the sky where Mom, Grandpa or your kids live, next to yours, with the time there. Then tap Send and a text about it is ready.</p>
-    <a class="button" href="https://apps.apple.com/app/apple-store/id6826905686?pt=128634784&amp;ct=site-home&amp;mt=8" data-ct="site-home">Download on the App Store</a>
-    <p class="small">Free on the App Store for iPhone, iPad and Apple&nbsp;Watch, with optional Family Weather Plus.</p>
+  <!-- W1: a living first screen. Two skies, live local times, one button. -->
+  <section class="hero2">
+    <div class="hero-words">
+      <p class="eyebrow"><img src="icon-180.png" width="28" height="28" alt=""> Family Weather</p>
+      <h1>Your family's weather, side by side</h1>
+      <p class="lede">See the sky where Mom, Grandpa or your kids live, next to yours, with the time there. A warm, funny line gives you a reason to call, and the text writes itself.</p>
+      <a class="button" href="https://apps.apple.com/app/apple-store/id6826905686?pt=128634784&amp;ct=site-home&amp;mt=8" data-ct="site-home">Download on the App Store</a>
+      <p class="small">Free for iPhone, iPad and Apple&nbsp;Watch. Family Weather Plus is optional.</p>
+    </div>
+
+    <figure class="skywin" id="skywin" aria-label="Two skies side by side: yours and Mom's, with the time in each place">
+      <div class="pane" data-side="me" data-phase="day">
+        <div class="clouds" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="pane-text">
+          <span class="who">You · <span data-f="city">Chicago</span></span>
+          <span class="temp" data-f="temp">36°</span>
+          <span class="clock" data-f="time">12:00 PM</span>
+        </div>
+      </div>
+      <div class="pane" data-side="them" data-phase="dusk">
+        <div class="clouds" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="pane-text">
+          <span class="who">Mom · <span data-f="city">Miami</span></span>
+          <span class="temp" data-f="temp">78°</span>
+          <span class="clock" data-f="time">1:00 PM</span>
+        </div>
+      </div>
+      <span class="gap" data-f="gap">42° apart</span>
+      <figcaption>
+        <span class="quip" data-f="quip">78° and lovely at Mom's. Somebody's showing off.</span>
+        <span class="note" data-f="note">Typical highs for this month. The times are live.</span>
+      </figcaption>
+    </figure>
   </section>
 
-  <section class="shots" aria-label="Screenshots">
-    <figure>
-      <img src="images/family-list.webp" width="220" height="407" alt="Family Weather's family list: Mom in Miami, Grandpa in Oslo, Sam in Tokyo and Aunt Rosa in Lisbon, each with their sky, local time, temperature and a Send button">
-      <figcaption>Everyone in one list <span class="plus">With Family Weather Plus</span></figcaption>
-    </figure>
-    <figure>
-      <img src="images/compare.webp" width="220" height="407" loading="lazy" alt="Compare: your day in San Francisco next to Mom's in Miami, three hours ahead, with the answer Mom's day looks nicer and what each of you should wear">
-      <figcaption>Compare two cities</figcaption>
-    </figure>
-    <figure>
-      <img src="images/radar.webp" width="220" height="407" loading="lazy" alt="3D rain radar standing up off the map around Lakeland, Tampa and Orlando, with You, Mom and Grandpa marked and the line: Rain at your place, Mom's and Grandpa's now">
-      <figcaption>3D rain radar <span class="plus">US and Canada</span></figcaption>
-    </figure>
+  <!-- W5: the privacy promise, right under the button. -->
+  <section class="promise" aria-label="Privacy">
+    <ul class="chips">
+      <li>No account</li><li>No ads</li><li>No tracking</li><li>No servers of our own</li>
+    </ul>
+    <p>Your family list, photos and settings stay on your own devices. Mom doesn't need the app.</p>
+    <!--
+      Tester quotes go here once each person has agreed in writing to be quoted (first name and city only).
+      Never invent a quote and never show a star rating before the App Store has about 50 ratings.
+      <ul class="quotes">
+        <li><blockquote>"…"</blockquote><cite>Name, City</cite></li>
+      </ul>
+    -->
   </section>
 
-  <h2>A small reason to talk to family, every day</h2>
-  <div class="features">
-    <div class="card"><h3>Everyone's sky, side by side</h3>
-      <p>Add Mom in Miami and Grandpa in Oslo by choosing their cities. See each sky and the local time there, so you know if it's a good time to call. They don't need the app.</p></div>
-    <div class="card"><h3>Compare two cities in plain words</h3>
-      <p>Put anyone's day next to yours and get a plain answer: whose day looks nicer, what to wear, who gets rain and a good time to call.</p></div>
-    <div class="card"><h3>A text that writes itself</h3>
-      <p>Tap Send beside a name and the message is ready: "Miami is 26°F warmer than Chicago today: 84°F there, 58°F here. Hoodie on my end, shorts on yours." With Plus, pick a tone, from warm to dry wit.</p></div>
-    <div class="card"><h3>3D rain radar, US and Canada</h3>
-      <p>Rain stands up off the map around you and your family, with a plain line like "Rain reaches Mom in about 20 min." Free, in the United States and Canada where radar reaches.</p></div>
-    <div class="card"><h3>The next hour of rain</h3>
-      <p>The rain clock shows when rain starts, how heavy it gets and when it stops, on the Lock Screen and in the Dynamic Island. Minute-by-minute rain shows where Apple Weather offers it.</p></div>
-    <div class="card"><h3>On iPad, Apple&nbsp;Watch and in Messages</h3>
-      <p>On iPad the Family Wall is home, with a living pane for each person. On Apple&nbsp;Watch each person has a page with a button that writes them a text. In Messages, send your sky as a sticker.</p></div>
-    <div class="card"><h3>Private by design</h3>
-      <p>No account, no ads, no tracking and no servers of our own. Your family, photos and settings stay on your devices unless you share them.</p></div>
-  </div>
+  <!-- W4: the 18 second film. Loads nothing until it's played. -->
+  <section class="film">
+    <div class="film-words">
+      <h2>When did you last call Mom?</h2>
+      <p>Everyone you love on one screen, a line that makes you smile, and your sky next to hers. Eighteen seconds.</p>
+    </div>
+    <video controls playsinline preload="none" poster="media/film-poster.webp" width="360" height="640">
+      <source src="media/family-weather-film.mp4" type="video/mp4">
+      <a href="media/family-weather-film.mp4">Watch the 18 second film</a>
+    </video>
+  </section>
 
-  <h2>Good to know</h2>
-  <h3>Is it free?</h3>
-  <p>Yes. The free app covers you and two people, with the radar (US and Canada), the rain clock, Compare, the Family Wall and the Messages and Apple&nbsp;Watch apps. Family Weather Plus adds everyone else you love, family widgets and complications, heads-ups when rain is about to reach someone, Theme Studio and tones for your texts. Plus works with Family Sharing.</p>
-  <h3>Where does the radar work?</h3>
-  <p>In the United States and Canada where weather radar reaches, but not Hawaii, Puerto Rico or the far north. Elsewhere the radar button doesn't show, and the rest of the app works as usual.</p>
+  <!-- W2: try it. Sample cities with typical highs, worked out on this page. No weather feed, nothing sent anywhere. -->
+  <section class="tryit" id="try">
+    <h2>Try it: whose day looks warmer?</h2>
+    <p class="sub">Pick your city and theirs. Everything is worked out on this page and nothing is sent anywhere.</p>
+    <form class="try-form" id="tryform" autocomplete="off">
+      <label for="try-me">You live in
+        <select id="try-me"></select>
+      </label>
+      <label for="try-name">Who
+        <input id="try-name" type="text" value="Mom" maxlength="20" spellcheck="false">
+      </label>
+      <label for="try-them">lives in
+        <select id="try-them"></select>
+      </label>
+      <div class="units" role="group" aria-label="Units">
+        <button type="button" id="unit-f" aria-pressed="true">°F</button>
+        <button type="button" id="unit-c" aria-pressed="false">°C</button>
+      </div>
+    </form>
+    <div class="try-out" id="tryout" aria-live="polite">
+      <p class="try-head" data-f="head">Try it with your own family. It works on this page.</p>
+      <p class="try-row"><span data-f="me"></span><span data-f="them"></span></p>
+      <p class="try-call" data-f="call"></p>
+      <p class="try-quip" data-f="quip"></p>
+      <div class="bubble" data-f="text"></div>
+      <div class="try-actions">
+        <button type="button" class="button" id="try-copy">Copy the text</button>
+        <a class="button secondary" id="try-sms" href="sms:" hidden>Text it</a>
+        <span id="try-status" role="status"></span>
+      </div>
+      <p class="small" data-f="note">Typical highs for this month, not today's forecast. The app uses the real forecast for any city in the world.</p>
+    </div>
+    <noscript><p class="small">Turn on JavaScript to try it here, or get the app to see your real family's weather.</p></noscript>
+  </section>
 
-  <h2>Read more</h2>
-  <ul class="readmore">
-    <li><a href="duo/">A weather app made for iPhone Duo</a></li>
-    <li><a href="compare-weather-two-cities/">Compare the weather in two cities, side by side, right now</a></li>
-    <li><a href="weather-where-your-parents-live/">How to keep an eye on the weather where your parents live</a></li>
-    <li><a href="long-distance-family-ideas/">Long-distance family ideas: small ways to stay in touch every day</a></li>
-  </ul>
+  <!-- W3: a day apart. Plain scrolling, real screens, every word is text. -->
+  <section class="story">
+    <h2>One day, two skies</h2>
+    <p class="sub">What a day looks like when someone you love lives somewhere else.</p>
+    <ol class="beats">
+      <li class="beat" data-phase="dawn">
+        <div class="beat-words">
+          <span class="beat-time">7:10 AM</span>
+          <h3>Coffee here. Sam is asleep in Tokyo.</h3>
+          <p>Everyone's sky and their local time, on one screen. A little moon means they're probably asleep, so you text now and call later.</p>
+        </div>
+        <img src="images/story/1-morning-family.webp" width="220" height="478" loading="lazy" alt="The Family screen: Mom in Miami, 84° and clear at 1:50 PM; Grandpa in Oslo, snowing at 6:50 PM; Sam in Tokyo at 2:50 AM; Aunt Rosa in Lisbon. Each has Send and Story buttons.">
+      </li>
+      <li class="beat" data-phase="day">
+        <div class="beat-words">
+          <span class="beat-time">12:40 PM</span>
+          <h3>22° apart, and two hours behind.</h3>
+          <p>Tap Mom and her sky sits next to yours, with the gap in plain words and the little notes you've traded.</p>
+        </div>
+        <img src="images/story/2-noon-apart.webp" width="220" height="478" loading="lazy" alt="Mom's page: Austin at 70° and 11:42 AM beside Portland at 48° and 7:54 AM, labelled 22° apart, with the line: Portland is 22° cooler and 2 hours behind.">
+      </li>
+      <li class="beat" data-phase="day">
+        <div class="beat-words">
+          <span class="beat-time">4:05 PM</span>
+          <h3>Rain reaches Mom in about 20 minutes.</h3>
+          <p>In the US and Canada, the 3D radar stands the rain up off the map around you and your family, and says it plainly. A good moment for "grab the umbrella".</p>
+        </div>
+        <img src="images/story/3-rain-radar.webp" width="220" height="407" loading="lazy" alt="3D rain radar standing up off the map around Lakeland, Tampa and Orlando, with You, Mom and Grandpa marked and the line: Rain at your place, Mom's and Grandpa's now">
+      </li>
+      <li class="beat" data-phase="dusk">
+        <div class="beat-words">
+          <span class="beat-time">5:41 PM</span>
+          <h3>Good time to call Mom.</h3>
+          <p>On your Home Screen, the Sky Clock shows everyone's time of day on one dial and who's up for a call. You never have to do time zone math again.</p>
+        </div>
+        <img src="images/story/4-call-widget.webp" width="220" height="478" loading="lazy" alt="Home Screen with an Our Skies widget showing five family skies, and a Sky Clock widget that says Good time to call Mom, 5:41 PM, 69°.">
+      </li>
+      <li class="beat" data-phase="night">
+        <div class="beat-words">
+          <span class="beat-time">8:30 PM</span>
+          <h3>Send your sky. Get hers back.</h3>
+          <p>Tap Send and the text is ready, with a picture of both skies. When you both have the app, swap sky photos in Messages and the bubble fills in with both.</p>
+        </div>
+        <img src="images/story/5-share-card.webp" width="240" height="300" loading="lazy" alt="The Your sky vs. mine picture: Austin at 70° and Portland at 48°, 22° apart, with the line 48° at Mom's. Two-sweater weather up there. Call Mom.">
+      </li>
+    </ol>
+  </section>
+
+  <section class="narrow">
+    <h2>A small reason to talk to family, every day</h2>
+    <div class="features">
+      <div class="card"><h3>Everyone's sky, side by side</h3>
+        <p>Add Mom in Miami and Grandpa in Oslo by choosing their cities. See each sky and the local time there, so you know if it's a good time to call. They don't need the app.</p></div>
+      <div class="card"><h3>Compare two cities in plain words</h3>
+        <p>Put anyone's day next to yours and get a plain answer: whose day looks nicer, what to wear, who gets rain and a good time to call.</p></div>
+      <div class="card"><h3>A text that writes itself</h3>
+        <p>Tap Send beside a name and the message is ready: "Miami is 26°F warmer than Chicago today: 84°F there, 58°F here. Hoodie on my end, shorts on yours." With Plus, pick a tone, from warm to dry wit.</p></div>
+      <div class="card"><h3>3D rain radar, US and Canada</h3>
+        <p>Rain stands up off the map around you and your family, with a plain line like "Rain reaches Mom in about 20 min." Free, in the United States and Canada where radar reaches.</p></div>
+      <div class="card"><h3>The next hour of rain</h3>
+        <p>The rain clock shows when rain starts, how heavy it gets and when it stops, on the Lock Screen and in the Dynamic Island. Minute-by-minute rain shows where Apple Weather offers it.</p></div>
+      <div class="card"><h3>On iPad, Apple&nbsp;Watch and in Messages</h3>
+        <p>On iPad the Family Wall is home, with a living pane for each person. On Apple&nbsp;Watch each person has a page with a button that writes them a text. In Messages, swap skies or send yours as a sticker.</p></div>
+    </div>
+  </section>
+
+  <!-- W6: Free and Plus side by side. No prices: they differ by country and change. -->
+  <section class="plans narrow" id="plus">
+    <h2>Free, or Plus for the whole family</h2>
+    <div class="plan-grid">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="plan-for">You and two people you love</p>
+        <ul>
+          <li>Everyone's sky and local time, side by side</li>
+          <li>Compare in plain words, with a good time to call</li>
+          <li>A text that writes itself, with a warm, funny line</li>
+          <li>3D rain radar in the US and Canada</li>
+          <li>The rain clock on your Lock Screen and in the Dynamic Island</li>
+          <li>A weather widget for you or anyone, the Sky Clock with you and one person</li>
+          <li>Sky Swap in Messages, the Apple&nbsp;Watch and iPad apps</li>
+        </ul>
+      </div>
+      <div class="plan plus">
+        <h3>Family Weather Plus</h3>
+        <p class="plan-for">Everyone you love, all day</p>
+        <ul>
+          <li>Follow as many people as you like</li>
+          <li>Family widgets: Our Skies, Family Street, everyone on the Sky Clock and three people on your Lock Screen</li>
+          <li>A heads-up when rain is on its way to someone you love</li>
+          <li>Your family on your Apple&nbsp;Watch face</li>
+          <li>Theme Studio, showpiece themes and every holiday theme year round</li>
+          <li>More tones for your texts, from warm to spicy</li>
+        </ul>
+        <p class="plan-note">Yearly starts with a free week. Monthly and once-for-life plans too. One purchase covers everyone in your Family Sharing group. The App Store shows the price for your country.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="narrow">
+    <h2>Good to know</h2>
+    <h3>Is it free?</h3>
+    <p>Yes. The free app covers you and two people, with the radar (US and Canada), the rain clock, Compare, the Family Wall and the Messages and Apple&nbsp;Watch apps. Family Weather Plus adds everyone else you love, family widgets and complications, heads-ups when rain is about to reach someone, Theme Studio and more tones for your texts. Plus works with Family Sharing.</p>
+    <h3>Where does the radar work?</h3>
+    <p>In the United States and Canada where weather radar reaches, but not Hawaii, Puerto Rico or the far north. Elsewhere the radar button doesn't show, and the rest of the app works as usual.</p>
+    <h3>What does the app know about me?</h3>
+    <p>Nothing we can see. There's no account and we run no servers. Forecasts come from Apple Weather with a rounded location. The <a href="privacy/">privacy policy</a> lists every service the app asks, and what each one gets.</p>
+
+    <h2>Read more</h2>
+    <ul class="readmore">
+      <li><a href="best-time-to-call-family-time-zones/">The best time to call family in another time zone</a></li>
+      <li><a href="weather-where-your-kid-is-at-college/">Is it raining where my kid is? Keeping up with a college student's weather</a></li>
+      <li><a href="check-on-family-during-a-storm/">How to check on family far away when a storm hits</a></li>
+      <li><a href="weather-app-for-grandparents/">A weather app grandparents can actually use</a></li>
+      <li><a href="family-weather-widget/">A weather widget with your whole family on it</a></li>
+      <li><a href="long-distance-relationship-weather/">Long-distance relationship? Share the same sky</a></li>
+      <li><a href="weather-where-your-parents-live/">How to keep an eye on the weather where your parents live</a></li>
+      <li><a href="compare-weather-two-cities/">Compare the weather in two cities, side by side, right now</a></li>
+      <li><a href="long-distance-family-ideas/">Long-distance family ideas: small ways to stay in touch every day</a></li>
+      <li><a href="duo/">A weather app made for iPhone Duo</a></li>
+    </ul>
+
+    <div class="endcta">
+      <a class="button" href="https://apps.apple.com/app/apple-store/id6826905686?pt=128634784&amp;ct=site-home-end&amp;mt=8" data-ct="site-home-end">Download on the App Store</a>
+    </div>
+  </section>
 
   <footer class="center">
     <p><a href="support/">Support</a> · <a href="privacy/">Privacy policy</a></p>
-    <p>Weather data provided by Apple Weather.</p>
+    <p>Weather data in the app is provided by Apple Weather. The examples on this page use typical monthly highs, not live weather.</p>
     <p>Radar. Data Source: Environment and Climate Change Canada and NOAA.</p>
   </footer>
 </main>
